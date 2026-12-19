@@ -1,0 +1,16 @@
+{
+  "models": [
+    "opencode/deepseek-v4.1-flash-free",
+    "opencode/flint-v1.1-free",
+    "opencode/nemotron-3.5-super-vl-free"
+  ],
+  "default_agent": "agy-worker",
+  "default_timeout_sec": 300,
+  "max_review_rounds": 2,
+  "cooldown": {
+    "initial_sec": 900,
+    "backoff_multiplier": 4,
+    "max_sec": 10800,
+    "gateway_limit_consecutive_failures": 2
+  }
+}

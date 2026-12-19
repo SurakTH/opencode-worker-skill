@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# OS & Editor
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local temp / test artifacts
+*.tmp
+.worktrees/
